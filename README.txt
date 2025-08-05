@@ -1,0 +1,1 @@
+Place your product images here and rename them as wallet1.jpg, wallet2.jpg, belt1.jpg, etc.
